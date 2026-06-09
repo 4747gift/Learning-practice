@@ -1,0 +1,77 @@
+# 本程序包含以下四个功能：
+# 1.最大公约数,2.最小公倍数,3.判断质数,4.求三角形面积
+
+def gcd(m,n):
+    '''
+    计算最大公约数
+    '''
+    if(m<=0 or n<=0):
+        print('Error')
+        return None
+    if(m<n):
+        m,n=n,m
+    r=m%n
+    while(r!=0):
+        m=n
+        n=r
+        r=m%n
+    return n
+
+def lcm(m,n):
+    """
+    :param m:第一个数
+    :param n:第二个数
+    :return:最小公倍数
+    """
+    g=gcd(m,n)
+    return(int(g*(m/g)*(n/g)))
+
+def is_prime(a):
+    if(type(a)!=int or a<0):
+        print("Error")
+        return None
+    flag=True
+    for i in range(2,int(a**0.5)+1):
+        if(a%i==0):
+            flag=False
+            break
+    if(flag and a!=0 and a!=1):
+        return("True")
+    else:
+        return("False")
+    
+def Area(a,b,c):
+    if(a<=0 or b<=0 or c<=0 or a+b<=c or b+c<=a or a+c<=b):
+        return None
+    p=(a+b+c)/2
+    S=(p*(p-a)*(p-b)*(p-c))**0.5
+    return S
+
+while(True):
+    print("基础数论问题")
+    print('*'*120)
+    print("1.最大公约数","2.最小公倍数","3.判断质数","4.求三角形面积",sep="\n")
+
+    a=0
+    while(a!=1 and a!=2 and a!=3 and a!=4):
+        a=int(input("Please choose a function : "))
+
+    if(a==1):
+        t=list(map(int,input("Please input two numbers : ").split()))
+        print(gcd(t[0],t[1]))
+    elif(a==2):
+        t=list(map(int,input("Please input two numbers : ").split()))
+        print(lcm(t[0],t[1]))
+    elif(a==3):
+        s=int(input("Please input a number : " ))
+        print(is_prime(s))
+    else:
+        s=list(map(int,input("Please input three numbers : ").split()))
+        print(Area(s[0],s[1],s[2]))
+    y='0'
+    while(y!='Y' and y!='N'):
+        y=input("Y or N ? : ")
+    if(y=='N'):
+        break
+    else:
+        continue
