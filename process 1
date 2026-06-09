@@ -1,0 +1,408 @@
+'''
+a=float(3)
+print(a,type(a),sep="--")
+a=int(a)
+print(a,type(a),sep="--")
+a=bool(a)
+print(a,type(a),sep="--")
+a=str(a)
+print(a,type(a),sep="--")
+'''
+'''
+b=8/3
+print(b,type(b),sep="--")
+b=8//3
+print(b,type(b),sep="--")
+
+c=b==2
+print(c,type(c),sep="--")
+
+d=(c==False or b==2)
+print(d,type(d),sep="--")
+d=(c==False and b==2)
+print(d,type(d),sep="--")
+'''
+
+#x=not 2 > 1 and 3 < 4 or 4 > 5 and 2 > 1 and 9 > 8 or 7 < 6
+#print(x)
+
+'''
+x=False > 1 and 3 < 4 or 4 > 5 and 2 > 1 and 9 > 8 or 7 < 6
+x=False and True or False and True and True or False
+x=False or False or False
+x=False
+'''
+'''x=95
+if (x<90) or (x>95):
+    print("Good")
+else:
+    print("Bad")'''
+
+'''a=int(input("Please input a Z : "))
+if a%2==0:
+    print("yes")
+else:
+    print("no")'''
+'''a=int(input("Please input a number a : "))
+b=int(input("Please input a number b : "))
+if a>b:
+    t=a
+    a=b
+    b=t
+print("a =",a,"  ","b =",b,sep=" ")'''
+'''for i in range(0,5,1):
+    print(i,sep="--",end="    ")'''
+'''a=0
+for i in range(1,101,1):
+    a+=i
+print("The sum is ",a)'''
+
+#n=int(input("Please input a number: "))
+'''for i in range(2,n+1,2):
+    print(i,end="   ")'''
+'''a,b=0,0
+n=int(input("Please input a number: "))
+for i in range(1,n+1,1):
+    if(i%2==1):
+        a+=i
+    else:
+        b+=i
+print("a =",a,"b =",b)'''
+'''for i in range(1,3,1):
+    None
+print(i)'''
+'''
+s,i=0,0
+while(s<=1000):
+    s+=i
+    i+=1
+print("n = ",i-1)'''
+
+#水仙花数
+'''for i in range(100,1000):
+    a=i%10
+    b=((i-a)%100)/10
+    c=i//100
+    if(i==a**3+b**3+c**3):
+        print(i,end="  ")'''
+
+#Perfect numbers
+'''n=0
+while(n<=0 or n>10000):
+    n=int(input("N = "))
+for i in range(1,n+1):
+    a=0
+    for j in range(1,i):
+        if(i%j==0):
+            a+=j
+    if(i==a):
+        print(i,end="  ")'''
+
+'''a=["dw","xw","xa","cwa"]
+print(a)
+print(type(a))'''
+
+'''a=[130,145,143]
+print(a)
+a.append(146)
+print(a)
+a.append(144)
+print(a)'''
+
+'''a=[3,4,5]
+n=int(input('n = '))
+if(n==1):
+    a.append([6,7,8])
+if(n==2):
+    a.extend([6,7,8])
+if(n==3):
+    m=int(input('m = '))
+    a.insert(m,0)
+print(a,type(a),sep="--")'''
+
+#a=[0,1,2,3,4,6]
+'''c=a.index(4,0,)
+print(c)
+a.reverse()
+print(a)
+a.reverse()
+print(len(a))
+d=a.index(3)
+print(d)
+a.clear()
+print(a,len(a))'''
+'''for i in range(len(a)):
+    print(a[i],end="  ")
+print(a,type(a))'''
+'''for i,j in enumerate(a):
+    print(i,j,sep="  ")'''
+
+'''b=list(range(1,9,2))
+print(b,type(b))'''
+'''b=[4,5]
+print(a+b)
+print(b*3+a*2)
+print(max(a+b),min(a+b),len(a+b),sum(a*3+b*2))'''
+
+'''a=float(input())
+b="{:.2f}".format(a)
+print(float(b))'''
+#a=[1,6,2,5,6,3]
+#print(a.count(0),a.count(6))
+'''a.reverse()
+a.reverse()
+while a.count(6)!=0:
+    a.remove(6)
+print(a)'''
+'''s="hello i.0"
+print(len(s))'''
+'''a=5.1
+b=str(a)
+print(b,type(b))
+'''
+'''a=format(3.1415,".2f")
+b=float(a)
+print(b,type(b))
+print("dwwkilgh\
+frw34t" )'''
+
+'''s="We Are The World"
+print(s.istitle())
+print(s.isalpha())
+print(s.isdigit(),s.isalnum(),s.isspace())
+t="dsadw vfff"
+print(t.isupper(),t.islower())'''
+
+'''s="we are the world"
+t=s.title()
+print(s,t,sep="----")
+u=s.swapcase()
+print(u)
+v=t.swapcase()
+print(v)
+w=v.upper()
+print(w)
+x=s.strip("we ard")
+print(x)'''
+#字符串是不可变对象，不能更改，只能重新赋值
+'''s="dele deldenn dele Dele "
+t=s.replace("d","D",2)
+print(s)
+print(t)
+print(t.count("d"))
+t=t.replace("d",' ')
+print(t)
+t=t.rjust(30,"-")
+print(t)'''
+
+'''s=[int(x) for x in input().split()]
+print(sum(s))'''
+
+#"切片"
+'''s=[3,6,5,8,9,0,5,6,5]
+t=s[:3:2]
+print(t)'''
+'''a=[2,5]
+b="r3r"
+print(a+list(b))'''
+'''a=[1,2,3,4,5,6]
+print(3 in a,9 not in a, 100 in a)'''
+
+# a=["a","f","r"]
+# print(''.join(a))
+
+'''a=[4,6,56,12,9,4,7]
+print(sorted(a,reverse=True))  '''
+
+# a={"a":12,"b":34,"c":56}
+# print(a,type(a))
+# a=dict(a=1,b=2,c=3,d=4)
+# print(a,type(a))
+
+# a=['a','b','c']
+# b=[1,2,3]
+# z=zip(a,b)
+# l=list(z)
+# l1=list(z)
+# print(l,l1)
+# c=dict(l)
+# print(c)
+
+# a=['a','b','c','d']
+# b=[12,34,56,78]
+# c=dict(list(zip(a,b)))
+# print(c)
+# print(c['b'],c['d'])
+
+# a=dict([['a',12],['b',34],['c',56],['d',78]])
+# print(a,type(a))
+# print('-'*20)
+# for x in a.keys():
+#     print(x,end="  ")
+# for x in a.values():
+#     print(x,end="  ")
+# for x,y in a.items():
+#     print(x,y,end="  ")
+# print("\n")
+# for z in a.items():
+#     print(z,end="  ")
+
+# students = {
+#     "张三": {"数学": 85, "语文": 92, "英语": 78},
+#     "李四": {"数学": 90, "语文": 88, "英语": 95},
+#     "王五": {"数学": 75, "语文": 80, "英语": 82}
+# }
+# students["赵六"]={"数学": 88,"语文": 90,"英语": 85}
+# students["张三"]["数学"]=90
+# print("李四的成绩 : ",end="")
+# for x,y in students["李四"].items():
+#         print(x,":",y)
+# print("\n")
+# print("全班课程平均分:")
+# s=[]
+# for x in students["张三"].keys():
+#     a=0
+#     for y in students.keys():
+#         a+=students[y][x]
+#     s.append(a/len(students))
+# t=0
+# for i in students["张三"].keys():
+#     print(i,":",s[t])
+#     t=t+1
+# s=[]
+# p=[]
+# t=0
+# for i in students.keys():
+#      s.append(sum(students[i].values()))
+#      p.append(i)
+# for i in range((len(s))):
+#      if s[i]==max(s):
+#           print("总分最高的学生 :",p[i],",","总分 :",s[i])
+
+# a=set([1,2,3,4])
+# a.add(7)
+# print(a)
+# a.remove(7)
+# print(a)
+# b={2,3,4,5}
+# c={1,2,3,4,7}
+# print(a.issubset(c),a.issubset(b),a.isdisjoint(b))
+
+#remove()与discard()的区别
+
+# a={1,2,3}
+# b={2,3,4,5}
+# print(a&b,a|b,a-b,a^b)
+
+# import time
+# s=time.time()
+# a=5
+# b=3
+# time.sleep(5)
+# print(str(a+b))
+# t=time.time()
+# print("\n")
+# print(t-s)
+
+# import time
+# t=time.localtime()
+# str_t=time.strftime("%Y-%m-%d %H:%M:%S",t)
+# print(str_t,type(str_t))
+
+# import datetime
+# t=datetime.date(1998,2,3)
+# print(t,type(t))
+# s=datetime.time(5,2,10)
+# print(s,type(s))
+
+# import time
+# t="2004-12-8"
+# s=time.strptime(t,"%Y-%m-%d")
+# print(s.tm_year,s.tm_mon,s.tm_mday,type(s))
+
+# import datetime
+# t=datetime.date(2005,9,3)
+# s=datetime.date(2003,9,1)
+# y=t-s
+# print(y,type(y))
+
+# import datetime
+# t1=datetime.date(2001,9,1)
+# t2=datetime.date(2000,8,5)
+# s1=datetime.time(5,1,2)
+# s2=datetime.time(3,2,2)
+# print(t1-t2,type(t1-t2))
+# y1=datetime.datetime.combine(t1,s1)
+# y2=datetime.datetime.combine(t2,s2)
+# print(y1-y2,type(y1-y2))
+
+# rangliuxingdoushixianxingfudeyuanwangxianhnianhuachengchibangdehaixianjiubuxinglewokuaisilewogaosuniwodfeshijieguyojiswhbang wodeshijeguojiban
+
+#先用time.localtime()获取本地时间，再转化成datetime数据类型
+# import time
+# import datetime
+# t=time.localtime()
+# str_t=time.strftime("%Y=%m-%d %H:%M:%S",t)
+# t=datetime.datetime.strptime(str_t,"%Y=%m-%d %H:%M:%S")
+# print(t,type(t))
+
+# import datetime
+# t=datetime.date.today()
+# s=datetime.datetime.now()
+# print(t,s,sep="\n")
+# print(t.year)
+# print(s.date())
+
+# import datetime
+# a=datetime.date.today()
+# print(a.weekday())
+# b=datetime.datetime.now()
+# print(b.weekday())
+
+# import datetime
+# a=datetime.date(1901,1,1)
+# b=datetime.date(2000,12,31)
+# ans=0
+# delta=datetime.timedelta(days=1)
+# while(a<=b):
+#     if(a.weekday()==0):
+#         ans+=1
+#     a+=delta
+# print(ans)
+
+# def p():
+#     print("wsad")
+# p()
+
+# def factorial(x):
+#     ans=1
+#     for i in range(1,x+1):
+#         ans*=i
+#     return ans
+# print(factorial(4))
+# n=int(input("Please input a number : "))
+# a=0
+# for i in range(1,n+1):
+#     a+=factorial(i)
+# print(a)
+
+# x,y=2,2
+# print(id(x),id(y),type(id(x)))
+# a={'a':20,'b':30}
+# print(a.pop('b'))
+
+# def ids(x):
+#     print(id(x))
+# x,y=3,5
+# print(id(x),id(y))
+# ids(x)
+# ids(y)
+#传入可变类型会修改本身
+# def change(x):
+#     x.append(1)
+#     return a
+# a=[4,5,6,7]
+# print(change(a))
+# print(a)
+# a=list(map(int,input().split()))
+# print(a)
