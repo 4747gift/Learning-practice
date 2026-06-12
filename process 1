@@ -445,3 +445,82 @@ print(sorted(a,reverse=True))  '''
 # b=set(a)
 # print(b)
 
+
+# a=list(x for x in range(5))
+# print(a)
+
+# from itertools import count,cycle,repeat
+# import time
+# for x in count(0,2):
+#     print(x,end="  ")
+#     if(x>=100):
+#         break
+#  for x in cycle([1,1,4,5,1,4]):
+#       print(x,end="  ")
+#       time.sleep(1)
+# for x in repeat(5,20):
+#     print(x,end="  ")
+# from itertools import accumulate
+# a=[3,1,2,4,5]
+# b=accumulate(a)
+# print(a,list(b))
+# c,d=accumulate(a,min),accumulate(a,max)
+# print(list(c),list(d))
+# import operator
+# e=accumulate(a,operator.mul)
+# print(list(e))
+
+# from itertools import chain
+# import operator
+# a=list(chain("acb","def"))
+# print("".join(a))
+
+# from itertools import product
+# ans=product([1,2,3],[4,5,6],repeat=2)
+# print(list(ans))
+# ans=product([1,2,3],[4,5,6],[7,8,9])
+# print(list(ans))
+
+# from itertools import permutations
+# a=[1,2,3,4]
+# print(list(permutations(a,2)))
+
+# from itertools import combinations
+# a=[1,2,3,4]
+# print(list(combinations(a,2)))
+# print(list(combinations(a,3)))
+# from winsound import Beep
+# def ring(a,b):
+#     Beep(a,b)
+# class teacher:
+#     x=12
+#     def __init__(self,a,b):
+#         self.name=a
+#         self.age=b
+#     def output(self):
+#         print("-"*80)
+#         print(f"Her name is {self.name} , and her age is {self.age}.")
+#     @classmethod
+#     def getx(cls):
+#         print(cls.x)
+#     @staticmethod
+#     def p():
+#         print("hello world")
+#     def class_begins(self,a,b):
+#         print("I am Han_Pinling.Class begins.Stand up.")
+#         ring(a,b)
+        
+# a=teacher("Han_Pinling",68)
+# print(a.name,a.age)
+# a.output()
+# print("-"*80)
+# print(a.x)
+# a.getx()
+# a.p()
+# a.x=55
+# print(a.x)
+# b=teacher("Liu_Shangjia",14)
+# print(b.x)
+# a.class_begins(500,0)
+# s=[a,b]
+# print(s[a].x)
