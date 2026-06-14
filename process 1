@@ -540,3 +540,119 @@ class Phone:
 
 phone1=Phone(True)
 phone1.call_by_5g()
+# class a:
+#     x=None
+#     y=None
+#     def __init__(self,x,y):
+#         self.x=x
+#         self.y=y
+#     def __str__(self):
+#        return f"ee"
+# a=a(1,2)
+# print(a)
+
+# class Person:
+#     __Name=None
+#     __Age=None
+#     def getname(self):
+#         return self.__Name
+#     def getage(self):
+#         return self.__Age
+#     def setname(self,name):
+#         self.__Name=name
+#     def setage(self,age):
+#         self.__Age=age
+#     def Introduce(self):
+#         print(f"Name={self.getname()},Age={self.getage()}.")
+#     def __init__(self,name,age):
+#         self.__Name=name
+#         self.__Age=age
+# class Student(Person):
+#     __ID=None
+#     __Studying_method=None
+#     def Introduce(self):
+#         print(f"Name={self.getname()},Age={self.getage()},ID={self.__ID}.")
+#     def Study(self):
+#         print(f"Studing in {self.__Studying_method} method")
+#     def __init__(self,name,age,id,studying_method):
+#         super().__init__(name,age)
+#         self.__ID=id
+#         self.__Studying_method=studying_method
+# class Teacher(Person):
+#     Subject=None
+#     Teaching_method=None
+#     def Introduce(self):
+#         print(f"Name={self.getname()},Age={self.getage()},Subject={self.Subject}.")
+#     def __init__(self, name, age,subject,teaching_method):
+#         super().__init__(name, age)
+#         self.Subject=subject
+#         self.Teaching_method=teaching_method
+# teacher1=Teacher("Han_Pinling",68,"Math","review")
+# teacher1.Introduce()
+# student1=Student("Zhang_Huanzhong",15,"7788","reading")
+# student1.Introduce()
+# student1.Study()
+
+# class a:
+#     x=None
+#     y=None
+#     def __init__(self,x,y):
+#         self.x=x
+#         self.y=y
+#     def __lt__(self, other):
+#         return self.x<other.x
+# m=a(2,5)
+# n=a(3,5)
+# print(m<n)
+
+# var1: int =5
+# var2: int =ord('z')
+# print(var1+var2)
+# s: list[int,str,list]=[4,'hust',[]]
+# print(s)
+# s: list[str]=[1,2,3]
+# print(s)
+# print(type(s[0]))
+# var1: list=5
+# print(var1,type(var1))
+
+# import random
+# import time
+# for i in range(10):
+#     a=random.randint(1,10) # type:int
+#     print(a)
+#     time.sleep(2)
+# def pl(x:int,y:int) :
+#     r=list(map(int,input("Please input two numbers : ").split()))
+#     print(r[0]+r[1]+x+y)
+# pl(4,5)
+
+# from typing import Union
+# s:Union[str,list[Union[int,str]]]='def'
+# print(s)
+
+# f=open("E:/Hust_files/read.txt","r",encoding="UTF-8")
+# print(type(f))
+# print(f)
+# # f.close()
+# s=[]
+# for i in range(3):
+#     r=f.readline()
+#     if not r:
+#         break
+#     s.append(r)
+# print(s)
+# t=''.join(s)
+# print(t)
+# print(f.read(10))
+# print(f.read())
+
+# with open("E:/Hust_files/read.txt","r",encoding="UTF-8") as f:
+#     # for line in f:
+#     #     words=line.split()
+#     #     print(words)
+
+# f=open("E:/test.txt","w",encoding="UTF-8")
+# f.write("de jc ij")
+# f.flush()
+# f.close()
